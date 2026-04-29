@@ -1,0 +1,30 @@
+# Python cache/runtime files
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local IDE/system files
+.idea/
+.vscode/
+.DS_Store
+.jbeval/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and local databases
+*.log
+*.sqlite3
+*.db
